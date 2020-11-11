@@ -1,4 +1,3 @@
-# Instructions
 ## Requirements & Installation
 
 ### Requirements
